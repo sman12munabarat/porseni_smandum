@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Twibbon PORSENI SMA Negeri 2 Maginti</title>
-<meta name="description" content="Saya ikut menyukseskan PORSENI SMA Negeri 2 Maginti! Buat dan unduh twibbon resmi untuk Siswa dan Guru.">
+<meta name="description" content="Siap menyukseskan PORSENI SMA Negeri 2 Maginti! Buat dan unduh twibbon resmi untuk Siswa dan Guru.">
 <meta property="og:title" content="Twibbon PORSENI SMA Negeri 2 Maginti">
-<meta property="og:description" content="Saya ikut menyukseskan PORSENI! Pasang fotomu sekarang — khusus Siswa, Guru, dan Keluarga Besar SMAN 2 Maginti.">
+<meta property="og:description" content="Siap menyukseskan PORSENI! Pasang fotomu sekarang — khusus Siswa, Guru, dan Keluarga Besar SMAN 2 Maginti.">
 <meta property="og:type" content="website">
 <style>
 :root{--biru:#0b3fa8;--biru-tua:#072a73;--emas:#ffc928;--emas-tua:#c99400;--putih:#fff;--teks:#0e1f45;--abu:#eef2fb}
@@ -54,7 +54,7 @@ footer{grid-column:1/-1;text-align:center;color:rgba(255,255,255,.85);font-size:
 <main class="wrap">
   <header>
     <h1>Twibbon PORSENI<small>Pekan Olahraga dan Seni SMA Negeri 2 Maginti</small></h1>
-    <div class="tagline">Saya Ikut Menyukseskan PORSENI!</div>
+    <div class="tagline">Siap Menyukseskan!</div>
   </header>
 
   <div class="stage"><canvas id="kanvas" width="1024" height="1536" aria-label="Pratinjau twibbon"></canvas></div>
@@ -182,8 +182,8 @@ footer{grid-column:1/-1;text-align:center;color:rgba(255,255,255,.85);font-size:
       ctx.fillText(labelPeran,512,py+ph/2+1);
     }
 
-    // Pita utama: "SAYA IKUT MENYUKSESKAN PORSENI"
-    var bw=650,bh=56,bx=512-bw/2,by=776;
+    // Pita utama: "SIAP MENYUKSESKAN"
+    var bw=440,bh=56,bx=512-bw/2,by=776;
     ctx.shadowColor='rgba(0,0,0,0.5)';
     ctx.shadowBlur=14;
     ctx.shadowOffsetY=4;
@@ -199,12 +199,12 @@ footer{grid-column:1/-1;text-align:center;color:rgba(255,255,255,.85);font-size:
     ctx.strokeStyle='#ffc928';
     ctx.stroke();
 
-    ctx.font='800 26px "Trebuchet MS","Segoe UI",sans-serif';
+    ctx.font='800 28px "Trebuchet MS","Segoe UI",sans-serif';
     ctx.shadowColor='rgba(0,0,0,0.65)';
     ctx.shadowBlur=4;
     ctx.shadowOffsetY=2;
     ctx.fillStyle='#ffffff';
-    ctx.fillText('SAYA IKUT MENYUKSESKAN PORSENI',512,by+bh/2+1);
+    ctx.fillText('SIAP MENYUKSESKAN',512,by+bh/2+1);
     ctx.restore();
   }
 
@@ -322,7 +322,7 @@ footer{grid-column:1/-1;text-align:center;color:rgba(255,255,255,.85);font-size:
         navigator.share({
           files:[file],
           title:'Twibbon PORSENI SMA Negeri 2 Maginti',
-          text:'Saya ikut menyukseskan PORSENI SMA Negeri 2 Maginti!'
+          text:'Siap menyukseskan PORSENI SMA Negeri 2 Maginti!'
         }).catch(function(){});
       }else{
         info('Perangkat tidak mendukung berbagi langsung. Silakan unduh lalu bagikan.');
@@ -333,7 +333,7 @@ footer{grid-column:1/-1;text-align:center;color:rgba(255,255,255,.85);font-size:
   salin.addEventListener('click',function(){
     var nama=(namaInput.value||'').trim();
     var siapa=peran==='Umum'?'Saya':('Saya '+peran+' SMA Negeri 2 Maginti'+(nama?' ('+nama+')':''));
-    var teks=siapa+' ikut menyukseskan PORSENI SMA Negeri 2 Maginti! "Satu Tekad, Satu Semangat Wujudkan Generasi Berprestasi Di SMAN 2 MAGINTI" #PORSENISMAN2Maginti #SMAN2Maginti';
+    var teks=siapa+' siap menyukseskan PORSENI SMA Negeri 2 Maginti! "Satu Tekad, Satu Semangat Wujudkan Generasi Berprestasi Di SMAN 2 MAGINTI" #PORSENISMAN2Maginti #SMAN2Maginti';
     if(navigator.clipboard&&navigator.clipboard.writeText){
       navigator.clipboard.writeText(teks).then(function(){info('Caption berhasil disalin!');});
     }else{
